@@ -148,52 +148,115 @@ Save-Page 'solutions/index.html' (Page 'en' 'Solutions — Delta Operations' 'Cl
 Save-Page 'fr/solutions/index.html' (Page 'fr' 'Solutions — Opérations Delta' 'Solutions pour intake client, soumissions, inventaire, suivi de dossiers et rapports automatiques.' '/fr/solutions/' '/solutions/' 'solutions' $solutionsFr)
 
 function ProductsBody([string]$Lang) {
-  $fr = $Lang -eq 'fr'
-  if ($fr) {
-    $label = 'PRODUITS'; $headline = 'Des outils conçus pour vos opérations.'
-    $intro = 'Découvrez WayCaptain, un produit d&rsquo;Opérations Delta pour relier le terrain et le bureau.'
-    $category = 'Livraisons et opérations sur le terrain'
-    $tagline = 'Vos livraisons. Votre équipe. Une seule plateforme.'
-    $description = 'WayCaptain est un logiciel de gestion des livraisons qui relie les chauffeurs à l&rsquo;équipe de bureau. Planifiez les tournées, répartissez les livraisons et suivez leur progression depuis un tableau de bord centralisé.'
-    $details = 'Sur le terrain, les chauffeurs consultent leurs affectations, ajoutent des notes et documentent les livraisons avec des photos et des heures de passage.'
-    $features = @('Planification et répartition des tournées','Suivi des livraisons et des chauffeurs','Photos de preuve de livraison et notes')
-    $cta = 'Découvrir WayCaptain'; $alt = 'Tableau de bord WayCaptain : tournées, chauffeurs et état des livraisons avec des données de démonstration.'
-    $caption = 'Aperçu du tableau de bord · Données de démonstration fictives'
-  } else {
-    $label = 'PRODUCTS'; $headline = 'Tools built for everyday operations.'
-    $intro = 'Meet WayCaptain, a Delta Operations product that connects your field team and office.'
-    $category = 'Delivery and field operations'
-    $tagline = 'Your deliveries. Your team. One platform.'
-    $description = 'WayCaptain is delivery management software that connects drivers with the office team. Plan routes, dispatch deliveries, and follow their progress from one central dashboard.'
-    $details = 'In the field, drivers can view their assignments, add notes, and document deliveries with photos and arrival and completion times.'
-    $features = @('Route planning and dispatch','Delivery and driver visibility','Proof of delivery photos and notes')
-    $cta = 'Explore WayCaptain'; $alt = 'WayCaptain dashboard showing routes, drivers, and delivery statuses with demonstration data.'
-    $caption = 'Dashboard preview · Fictional demonstration data'
-  }
-  $featureHtml = ($features | ForEach-Object { "<li>$_</li>" }) -join ''
-  return (PageHero $label $headline $intro) + @"
+  if ($Lang -eq 'fr') {
+    return (PageHero 'PRODUITS' 'Des outils conçus pour vos opérations.' 'Découvrez WayCaptain, Holoxium et Delta Facture, des produits conçus par Opérations Delta.') + @'
 <section class="section"><div class="container">
   <article class="product-showcase" aria-labelledby="waycaptain-title">
     <div class="product-copy">
-      <p class="eyebrow">$category</p>
+      <p class="eyebrow">Livraisons et opérations sur le terrain</p>
       <h2 id="waycaptain-title">WayCaptain</h2>
-      <p class="product-tagline">$tagline</p>
-      <p>$description</p><p>$details</p>
-      <ul class="product-features">$featureHtml</ul>
-      <a class="button" href="https://www.waycaptain.com/">$cta <span aria-hidden="true">↗</span></a>
+      <p class="product-tagline">Vos livraisons. Votre équipe. Une seule plateforme.</p>
+      <p>WayCaptain est un logiciel de gestion des livraisons qui relie les chauffeurs à l&rsquo;équipe de bureau. Planifiez les tournées, répartissez les livraisons et suivez leur progression depuis un tableau de bord centralisé.</p><p>Sur le terrain, les chauffeurs consultent leurs affectations, ajoutent des notes et documentent les livraisons avec des photos et des heures de passage.</p>
+      <ul class="product-features"><li>Planification et répartition des tournées</li><li>Suivi des livraisons et des chauffeurs</li><li>Photos de preuve de livraison et notes</li></ul>
+      <a class="button" href="https://www.waycaptain.com/">Découvrir WayCaptain <span aria-hidden="true">↗</span></a>
       <p class="product-domain">www.waycaptain.com</p>
     </div>
     <figure class="product-preview">
       <div class="product-preview-bar" aria-hidden="true"><span></span><span></span><span></span><b>WayCaptain</b></div>
-      <a href="https://www.waycaptain.com/"><img src="/assets/img/waycaptain-dashboard-$Lang.webp" alt="$alt" width="1280" height="780" decoding="async"></a>
-      <figcaption>$caption</figcaption>
+      <a href="https://www.waycaptain.com/"><img src="/assets/img/waycaptain-dashboard-fr.webp" alt="Tableau de bord WayCaptain : tournées, chauffeurs et état des livraisons avec des données de démonstration." width="1280" height="780" decoding="async"></a>
+      <figcaption>Aperçu du tableau de bord · Données de démonstration fictives</figcaption>
+    </figure>
+  </article>
+  <article class="product-showcase" aria-labelledby="holoxium-title" style="margin-top:2rem">
+    <div class="product-copy">
+      <p class="eyebrow">Intelligence artificielle · À venir</p>
+      <h2 id="holoxium-title">Holoxium</h2>
+      <p class="product-tagline">L’intelligence devient visible.</p>
+      <p>Une nouvelle forme de présence s’annonce. Holoxium est un projet en développement qui explore une façon plus visible et naturelle d’interagir avec l’intelligence artificielle.</p>
+      <p>Découvrez le projet et suivez son évolution. Les inscriptions ouvriront bientôt.</p>
+      <a class="button" href="https://holoxium.com/fr/">Découvrir Holoxium <span aria-hidden="true">↗</span></a>
+      <p class="product-domain">holoxium.com</p>
+    </div>
+    <figure class="product-preview">
+      <div class="product-preview-bar" aria-hidden="true"><span></span><span></span><span></span><b>HOLOXIUM</b></div>
+      <a href="https://holoxium.com/fr/"><img src="https://holoxium.com/hero.webp" alt="Concept visuel de Holoxium." width="1000" height="1250" loading="lazy" decoding="async" style="display:block;width:100%;height:clamp(240px,35vw,440px);object-fit:contain;background:#080c14"></a>
+      <figcaption>Holoxium · Aperçu du concept · En développement</figcaption>
+    </figure>
+  </article>
+  <article class="product-showcase" aria-labelledby="delta-facture-title" style="margin-top:2rem">
+    <div class="product-copy">
+      <p class="eyebrow">Facturation mobile · À partir de 299 $ CA</p>
+      <h2 id="delta-facture-title">Delta Facture</h2>
+      <p class="product-tagline">Votre entreprise. Votre logo. Vos couleurs.</p>
+      <p>Une application de facturation personnalisée pour les travailleurs autonomes et les petites entreprises. Créez et envoyez vos factures PDF, gérez vos clients et consultez votre historique depuis votre téléphone.</p>
+      <ul class="product-features"><li>iPhone · Android sur demande</li><li>Interface en français ou en anglais</li><li>Logo, couleurs et modèle de facture personnalisés</li></ul>
+      <a class="button" href="https://deltabill.deltaoperations.ca/">Découvrir Delta Facture <span aria-hidden="true">↗</span></a>
+      <p class="product-domain">deltabill.deltaoperations.ca</p>
+    </div>
+    <figure class="product-preview">
+      <div class="product-preview-bar" aria-hidden="true"><span></span><span></span><span></span><b>Delta Facture</b></div>
+      <a href="https://deltabill.deltaoperations.ca/"><img src="https://deltabill.deltaoperations.ca/preview-fr.svg" alt="Maquette de Delta Facture avec logo et couleurs personnalisés." width="1000" height="700" loading="lazy" decoding="async" style="display:block;width:100%;height:auto;background:#080c15"></a>
+      <figcaption>Delta Facture · Maquette illustrative</figcaption>
     </figure>
   </article>
 </div></section>
-"@
+'@
+  }
+  return (PageHero 'PRODUCTS' 'Tools built for everyday operations.' 'Explore WayCaptain, Holoxium, and Delta Facture, products designed by Delta Operations.') + @'
+<section class="section"><div class="container">
+  <article class="product-showcase" aria-labelledby="waycaptain-title">
+    <div class="product-copy">
+      <p class="eyebrow">Delivery and field operations</p>
+      <h2 id="waycaptain-title">WayCaptain</h2>
+      <p class="product-tagline">Your deliveries. Your team. One platform.</p>
+      <p>WayCaptain is delivery management software that connects drivers with the office team. Plan routes, dispatch deliveries, and follow their progress from one central dashboard.</p><p>In the field, drivers can view their assignments, add notes, and document deliveries with photos and arrival and completion times.</p>
+      <ul class="product-features"><li>Route planning and dispatch</li><li>Delivery and driver visibility</li><li>Proof of delivery photos and notes</li></ul>
+      <a class="button" href="https://www.waycaptain.com/">Explore WayCaptain <span aria-hidden="true">↗</span></a>
+      <p class="product-domain">www.waycaptain.com</p>
+    </div>
+    <figure class="product-preview">
+      <div class="product-preview-bar" aria-hidden="true"><span></span><span></span><span></span><b>WayCaptain</b></div>
+      <a href="https://www.waycaptain.com/"><img src="/assets/img/waycaptain-dashboard-en.webp" alt="WayCaptain dashboard showing routes, drivers, and delivery statuses with demonstration data." width="1280" height="780" decoding="async"></a>
+      <figcaption>Dashboard preview · Fictional demonstration data</figcaption>
+    </figure>
+  </article>
+  <article class="product-showcase" aria-labelledby="holoxium-title" style="margin-top:2rem">
+    <div class="product-copy">
+      <p class="eyebrow">Artificial intelligence · Coming soon</p>
+      <h2 id="holoxium-title">Holoxium</h2>
+      <p class="product-tagline">Intelligence, Made Visible.</p>
+      <p>A new kind of presence is coming. Holoxium is an upcoming project exploring a more visible, natural way to interact with artificial intelligence.</p>
+      <p>Discover the project and follow its development. Registration opens soon.</p>
+      <a class="button" href="https://holoxium.com/en/">Discover Holoxium <span aria-hidden="true">↗</span></a>
+      <p class="product-domain">holoxium.com</p>
+    </div>
+    <figure class="product-preview">
+      <div class="product-preview-bar" aria-hidden="true"><span></span><span></span><span></span><b>HOLOXIUM</b></div>
+      <a href="https://holoxium.com/en/"><img src="https://holoxium.com/hero.webp" alt="Holoxium's visual concept." width="1000" height="1250" loading="lazy" decoding="async" style="display:block;width:100%;height:clamp(240px,35vw,440px);object-fit:contain;background:#080c14"></a>
+      <figcaption>Holoxium · Concept preview · In development</figcaption>
+    </figure>
+  </article>
+  <article class="product-showcase" aria-labelledby="delta-facture-title" style="margin-top:2rem">
+    <div class="product-copy">
+      <p class="eyebrow">Mobile invoicing · From CAD $299</p>
+      <h2 id="delta-facture-title">Delta Facture</h2>
+      <p class="product-tagline">Your company. Your logo. Your colors.</p>
+      <p>A personalized invoicing app for freelancers and small businesses. Create and email PDF invoices, manage clients, and view your invoice history from your phone.</p>
+      <ul class="product-features"><li>iPhone · Android on request</li><li>French or English interface</li><li>Custom logo, colors and invoice template</li></ul>
+      <a class="button" href="https://deltabill.deltaoperations.ca/en/">Explore Delta Facture <span aria-hidden="true">↗</span></a>
+      <p class="product-domain">deltabill.deltaoperations.ca</p>
+    </div>
+    <figure class="product-preview">
+      <div class="product-preview-bar" aria-hidden="true"><span></span><span></span><span></span><b>Delta Facture</b></div>
+      <a href="https://deltabill.deltaoperations.ca/en/"><img src="https://deltabill.deltaoperations.ca/preview-en.svg" alt="Delta Facture mockup with custom logo and colors." width="1000" height="700" loading="lazy" decoding="async" style="display:block;width:100%;height:auto;background:#080c15"></a>
+      <figcaption>Delta Facture · Illustrative mockup</figcaption>
+    </figure>
+  </article>
+</div></section>
+'@
 }
-Save-Page 'products/index.html' (Page 'en' 'Products — WayCaptain | Delta Operations' 'Discover WayCaptain, delivery and field operations software by Delta Operations. Plan routes, dispatch drivers, and document deliveries.' '/products/' '/fr/produits/' 'products' (ProductsBody 'en'))
-Save-Page 'fr/produits/index.html' (Page 'fr' 'Produits — WayCaptain | Opérations Delta' 'Découvrez WayCaptain, le logiciel de gestion des livraisons d&rsquo;Opérations Delta. Planifiez les tournées, répartissez les livraisons et suivez vos chauffeurs.' '/fr/produits/' '/products/' 'products' (ProductsBody 'fr'))
+Save-Page 'products/index.html' (Page 'en' 'Products — WayCaptain, Holoxium &amp; Delta Facture | Delta Operations' 'Discover WayCaptain, Holoxium, and Delta Facture, a personalized mobile invoicing app for small businesses.' '/products/' '/fr/produits/' 'products' (ProductsBody 'en'))
+Save-Page 'fr/produits/index.html' (Page 'fr' 'Produits — WayCaptain, Holoxium et Delta Facture | Opérations Delta' 'Découvrez WayCaptain, Holoxium et Delta Facture, une application de facturation mobile personnalisée pour les petites entreprises.' '/fr/produits/' '/products/' 'products' (ProductsBody 'fr'))
 
 $sectorsEn=(PageHero 'SECTORS' 'Technology shaped around the organization.' 'Sector context changes the constraints, language, users, data, and risk. We adapt the solution to each environment.')+'<section class="section"><div class="container"><div class="grid three"><article class="card" id="professional"><h2>Professional services</h2><p>Public websites, client portals, documents, approvals, communication, and billing support.</p></article><article class="card" id="construction"><h2>Construction and real estate</h2><p>Work orders, field apps, inspections, maintenance, document control, and reporting.</p></article><article class="card" id="manufacturing"><h2>Manufacturing</h2><p>Production software, quality checks, equipment integrations, inventory, maintenance, and reports.</p></article><article class="card" id="retail"><h2>Retail</h2><p>E-commerce, mobile experiences, inventory, purchasing, product information, and customer workflows.</p></article><article class="card" id="health"><h2>Health and wellness</h2><p>Websites, scheduling, client communication, and administrative tools with appropriate privacy.</p></article><article class="card"><h2>Any other sector</h2><p>We work with businesses, nonprofits, teams, and organizations wherever a well-designed digital solution can help.</p></article></div></div></section>'
 $sectorsFr=(PageHero 'SECTEURS' 'Une technologie adaptée à votre organisation.' 'Le secteur change les contraintes, le langage, les utilisateurs, les données et le risque. Nous adaptons la solution à chaque environnement.')+'<section class="section"><div class="container"><div class="grid three"><article class="card" id="professionnels"><h2>Services professionnels</h2><p>Sites publics, portails clients, documents, approbations, communications et soutien à la facturation.</p></article><article class="card" id="construction"><h2>Construction et immobilier</h2><p>Bons de travail, apps terrain, inspections, entretien, contrôle documentaire et rapports.</p></article><article class="card" id="manufacturier"><h2>Manufacturier</h2><p>Logiciels de production, contrôles qualité, intégrations d&rsquo;équipements, inventaire, entretien et rapports.</p></article><article class="card" id="detail"><h2>Commerce de détail</h2><p>Commerce électronique, expériences mobiles, inventaire, achats, information produit et parcours clients.</p></article><article class="card" id="sante"><h2>Santé et bien-être</h2><p>Sites web, planification, communications clients et outils administratifs avec confidentialité appropriée.</p></article><article class="card"><h2>Tout autre secteur</h2><p>Nous travaillons avec des entreprises, organismes, équipes et organisations partout où une bonne solution numérique peut aider.</p></article></div></div></section>'
