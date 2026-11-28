@@ -190,12 +190,12 @@ function ProductsBody([string]$Lang) {
       <p class="product-tagline">Votre entreprise. Votre logo. Vos couleurs.</p>
       <p>Une application de facturation personnalisée pour les travailleurs autonomes et les petites entreprises. Créez et envoyez vos factures PDF, gérez vos clients et consultez votre historique depuis votre téléphone.</p>
       <ul class="product-features"><li>iPhone · Android sur demande</li><li>Interface en français ou en anglais</li><li>Logo, couleurs et modèle de facture personnalisés</li></ul>
-      <a class="button" href="https://deltabill.deltaoperations.ca/">Découvrir Delta Facture <span aria-hidden="true">↗</span></a>
-      <p class="product-domain">deltabill.deltaoperations.ca</p>
+      <a class="button" href="https://deltafacture.com/">Découvrir Delta Facture <span aria-hidden="true">↗</span></a>
+      <p class="product-domain">deltafacture.com</p>
     </div>
     <figure class="product-preview">
       <div class="product-preview-bar" aria-hidden="true"><span></span><span></span><span></span><b>Delta Facture</b></div>
-      <a href="https://deltabill.deltaoperations.ca/"><img src="/assets/img/delta-facture-aurevia.png" alt="Maquette de Delta Facture personnalisée pour Aurevia Services, une entreprise fictive." width="1101" height="1376" loading="lazy" decoding="async" style="display:block;width:100%;height:auto;background:#080c15"></a>
+      <a href="https://deltafacture.com/"><img src="/assets/img/delta-facture-aurevia.png" alt="Maquette de Delta Facture personnalisée pour Aurevia Services, une entreprise fictive." width="1101" height="1376" loading="lazy" decoding="async" style="display:block;width:100%;height:auto;background:#080c15"></a>
       <figcaption>Aurevia Services · Entreprise fictive · Exemple de personnalisation</figcaption>
     </figure>
   </article>
@@ -243,12 +243,12 @@ function ProductsBody([string]$Lang) {
       <p class="product-tagline">Your company. Your logo. Your colors.</p>
       <p>A personalized invoicing app for freelancers and small businesses. Create and email PDF invoices, manage clients, and view your invoice history from your phone.</p>
       <ul class="product-features"><li>iPhone · Android on request</li><li>French or English interface</li><li>Custom logo, colors and invoice template</li></ul>
-      <a class="button" href="https://deltabill.deltaoperations.ca/en/">Explore Delta Facture <span aria-hidden="true">↗</span></a>
-      <p class="product-domain">deltabill.deltaoperations.ca</p>
+      <a class="button" href="https://deltafacture.com/en/">Explore Delta Facture <span aria-hidden="true">↗</span></a>
+      <p class="product-domain">deltafacture.com</p>
     </div>
     <figure class="product-preview">
       <div class="product-preview-bar" aria-hidden="true"><span></span><span></span><span></span><b>Delta Facture</b></div>
-      <a href="https://deltabill.deltaoperations.ca/en/"><img src="/assets/img/delta-facture-aurevia.png" alt="Aurevia Services, a fictional company shown with a personalized Delta Facture app and launch pricing." width="1101" height="1376" loading="lazy" decoding="async" style="display:block;width:100%;height:auto;background:#080c15"></a>
+      <a href="https://deltafacture.com/en/"><img src="/assets/img/delta-facture-aurevia.png" alt="Aurevia Services, a fictional company shown with a personalized Delta Facture app and launch pricing." width="1101" height="1376" loading="lazy" decoding="async" style="display:block;width:100%;height:auto;background:#080c15"></a>
       <figcaption>Aurevia Services · Fictional business · French-language example</figcaption>
     </figure>
   </article>
