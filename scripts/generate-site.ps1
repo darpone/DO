@@ -195,8 +195,8 @@ function ProductsBody([string]$Lang) {
     </div>
     <figure class="product-preview">
       <div class="product-preview-bar" aria-hidden="true"><span></span><span></span><span></span><b>Delta Facture</b></div>
-      <a href="https://deltabill.deltaoperations.ca/"><img src="https://deltabill.deltaoperations.ca/preview-fr.svg" alt="Maquette de Delta Facture avec logo et couleurs personnalisés." width="1000" height="700" loading="lazy" decoding="async" style="display:block;width:100%;height:auto;background:#080c15"></a>
-      <figcaption>Delta Facture · Maquette illustrative</figcaption>
+      <a href="https://deltabill.deltaoperations.ca/"><img src="/assets/img/delta-facture-aurevia.png" alt="Maquette de Delta Facture personnalisée pour Aurevia Services, une entreprise fictive." width="1101" height="1376" loading="lazy" decoding="async" style="display:block;width:100%;height:auto;background:#080c15"></a>
+      <figcaption>Aurevia Services · Entreprise fictive · Exemple de personnalisation</figcaption>
     </figure>
   </article>
 </div></section>
@@ -248,8 +248,8 @@ function ProductsBody([string]$Lang) {
     </div>
     <figure class="product-preview">
       <div class="product-preview-bar" aria-hidden="true"><span></span><span></span><span></span><b>Delta Facture</b></div>
-      <a href="https://deltabill.deltaoperations.ca/en/"><img src="https://deltabill.deltaoperations.ca/preview-en.svg" alt="Delta Facture mockup with custom logo and colors." width="1000" height="700" loading="lazy" decoding="async" style="display:block;width:100%;height:auto;background:#080c15"></a>
-      <figcaption>Delta Facture · Illustrative mockup</figcaption>
+      <a href="https://deltabill.deltaoperations.ca/en/"><img src="/assets/img/delta-facture-aurevia.png" alt="Aurevia Services, a fictional company shown with a personalized Delta Facture app and launch pricing." width="1101" height="1376" loading="lazy" decoding="async" style="display:block;width:100%;height:auto;background:#080c15"></a>
+      <figcaption>Aurevia Services · Fictional business · French-language example</figcaption>
     </figure>
   </article>
 </div></section>
